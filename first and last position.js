@@ -1,9 +1,3 @@
-/**
- * @param {number[]} nums
- * @param {number} target
- * @return {number[]}
- */
-
 function lower_bound(arr , x) {
     lo = 0;
     hi = arr.length - 1;
@@ -21,7 +15,6 @@ function lower_bound(arr , x) {
 
     }
     return ans;
-
 
 }
 

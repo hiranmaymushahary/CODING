@@ -1,4 +1,3 @@
-
 function search(nums, target) {
     let lo = 0;
     let hi = nums.length - 1;
@@ -37,3 +36,4 @@ function search(nums, target) {
 
 // Example test:
 console.log(search([4, 5, 6, 7, 0, 1, 2], 0)); // Output: 4
+
